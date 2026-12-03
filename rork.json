@@ -1,0 +1,10 @@
+{
+  "apps": [
+    {
+      "name": "Mi Entrenamiento",
+      "path": "android-mi-entrenamiento",
+      "framework": "kotlin"
+    }
+  ],
+  "$schema": "https://rork.com/schema/rork.json"
+}
